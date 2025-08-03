@@ -1,0 +1,19 @@
+[project]
+name = "energy-analysis"
+version = "0.1.0"
+description = "US Weather + Energy Demand Analysis Pipeline"
+authors = [{name = "Your Name"}]
+requires-python = ">=3.9"
+
+dependencies = [
+    "pandas",
+    "numpy",
+    "requests",
+    "pyyaml",
+    "python-dotenv",
+    "scipy",
+    "plotly",
+    "streamlit"
+]
+
+[tool.uv] # if using uv

@@ -1,0 +1,27 @@
+api_keys:
+  noaa_token: "hZgCJShXKLYtAnvSFWuSrraNBXNynaBr"
+  eia_token: "FnhtaZLUtQcVcAOqlolgqqKMnZEUCth0frsYLr4x"
+
+cities:
+  - name: New York
+    noaa_station_id: GHCND:USW00094728
+    eia_region_code: NYIS
+
+  - name: Chicago
+    noaa_station_id: GHCND:USW00094846
+    eia_region_code: PJM
+
+  - name: Houston
+    noaa_station_id: GHCND:USW00012960
+    eia_region_code: ERCO
+
+  - name: Phoenix
+    noaa_station_id: GHCND:USW00023183
+    eia_region_code: AZPS
+
+  - name: Seattle
+    noaa_station_id: GHCND:USW00024233
+    eia_region_code: SCL
+
+date_range:
+  historical_days: 90
